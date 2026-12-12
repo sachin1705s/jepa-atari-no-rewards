@@ -1,0 +1,19 @@
+{
+  "run": "benchmark/runs/s3_atari_breakout_play_v5",
+  "games": 20,
+  "mismatches": [],
+  "source_changes": [],
+  "summary": {
+    "jepa": {
+      "mean": 12.3,
+      "std": 6.000833275471,
+      "games": 10
+    },
+    "shuffled": {
+      "mean": 4.2,
+      "std": 2.1354156504062622,
+      "games": 10
+    }
+  },
+  "verified": true
+}

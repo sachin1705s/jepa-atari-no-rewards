@@ -1,0 +1,55 @@
+{
+  "protocol": "benchmark/PROTOCOL_v3.md amendment 1",
+  "game": "atari_breakout",
+  "args": {
+    "heads": "benchmark/runs/s3_atari_breakout_heads_v3_exploratory_ckpt24000",
+    "out": "benchmark/runs/s3_atari_breakout_play_v6",
+    "players": [
+      "jepa",
+      "shuffled",
+      "scripted",
+      "random"
+    ],
+    "seeds": [
+      45100,
+      45101,
+      45102,
+      45103,
+      45104,
+      45105,
+      45106,
+      45107,
+      45108,
+      45109
+    ],
+    "cap": 3000,
+    "bank": 64,
+    "clip_seed": 45100,
+    "game": "atari_breakout",
+    "min_hold": 1,
+    "goal": "v2"
+  },
+  "seeds": [
+    45100,
+    45101,
+    45102,
+    45103,
+    45104,
+    45105,
+    45106,
+    45107,
+    45108,
+    45109
+  ],
+  "checkpoint_sha256": "2422a4bee3da2cb46f5ab2aed25bbb92b772f5720b205bf13b496ceeb34712df",
+  "head_sha256": "bca214154c88dca2e3d572d7611d7c5741788fb265acdc2eab8b0651146a8bda",
+  "goal": "amendment 2: sum over 8 imagined steps of (paddle y - ball y)^2; noop when no ball is read on the current real frame, read by the head from imagined latents; no score or reward",
+  "sources": {
+    "benchmark/atari_play.py": "87a1e47ff9a6ef2ca4a69135d0ce36638e12317d394777e2a739c390829e1bf3",
+    "benchmark/atari_heads.py": "e7f5bed3e20abd34beedf1ad925384a5c5c4bf26647c36a26197e0fab2987a5e",
+    "benchmark/games.py": "6fed4186a312306714d38a1cc443327cd882f46b639713b3bc92cc481ea3c979",
+    "benchmark/atari_players.py": "8d9cdc0ad172693245f2b69dfb5124222cc578b8cc333ea02632ac3a1e5a5c73",
+    "benchmark/train_jepa_v2.py": "7a3aee2b69db1adaa14ae2e6906527ad6dff5b2004212ac71707948839746ec4",
+    "aqmario/model.py": "4f3aa605494d2d0426c9306b0f77e9f2449865db3539296cb306b4e1fd7b7263"
+  }
+}

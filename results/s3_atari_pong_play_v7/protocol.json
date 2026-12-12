@@ -1,0 +1,44 @@
+{
+  "protocol": "benchmark/PROTOCOL_v3.md amendment 1",
+  "game": "atari_pong",
+  "args": {
+    "heads": "benchmark/runs/s3_atari_pong_heads_v3",
+    "out": "benchmark/runs/s3_atari_pong_play_v7",
+    "players": [
+      "jepa",
+      "shuffled",
+      "scripted",
+      "random"
+    ],
+    "seeds": null,
+    "cap": 30000,
+    "bank": 64,
+    "clip_seed": 44000,
+    "game": "atari_pong",
+    "min_hold": 1,
+    "goal": "v2"
+  },
+  "seeds": [
+    44000,
+    44001,
+    44002,
+    44003,
+    44004,
+    44005,
+    44006,
+    44007,
+    44008,
+    44009
+  ],
+  "checkpoint_sha256": "c3b46321bffeebb24eb6bb23f16d5b773b3e87af5d99b6383d8f49ee53dc2c95",
+  "head_sha256": "9661b1185bfb2a6401abcb793a41cece5fd96a90746fc074b9866332d0c05aa5",
+  "goal": "amendment 2: sum over 8 imagined steps of (paddle y - ball y)^2; noop when no ball is read on the current real frame, read by the head from imagined latents; no score or reward",
+  "sources": {
+    "benchmark/atari_play.py": "87a1e47ff9a6ef2ca4a69135d0ce36638e12317d394777e2a739c390829e1bf3",
+    "benchmark/atari_heads.py": "b372f99884ea5c341968c200662cb7df7a144e56e920d602777f45a115ca13b3",
+    "benchmark/games.py": "6fed4186a312306714d38a1cc443327cd882f46b639713b3bc92cc481ea3c979",
+    "benchmark/atari_players.py": "8d9cdc0ad172693245f2b69dfb5124222cc578b8cc333ea02632ac3a1e5a5c73",
+    "benchmark/train_jepa_v2.py": "acdf9f03dc17b766a5d83cadaee5c28c37ce4fbfe8d81d4668e2396dea1062f5",
+    "aqmario/model.py": "4f3aa605494d2d0426c9306b0f77e9f2449865db3539296cb306b4e1fd7b7263"
+  }
+}

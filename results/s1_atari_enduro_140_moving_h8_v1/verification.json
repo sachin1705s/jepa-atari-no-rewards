@@ -1,0 +1,160 @@
+{
+  "run": "benchmark/runs/s1_atari_enduro_140_moving_h8_v1",
+  "game": "atari_enduro",
+  "source_changes": [],
+  "checkpoints": [
+    {
+      "step": 4000,
+      "recorded": {
+        "prediction_mse": 0.40202051401138306,
+        "persistence_mse": 0.771335051394999,
+        "shuffled_action_mse": 0.7132440153509378,
+        "action_gap": 0.8032887317240238,
+        "effective_rank": 8.40366268157959,
+        "shuffled_over_true": 1.7741483095828852,
+        "gap_over_true": 1.9981287116639004,
+        "passes": true
+      },
+      "recomputed": {
+        "prediction_mse": 0.4019978465512395,
+        "persistence_mse": 0.7713036490604281,
+        "shuffled_action_mse": 0.713233258575201,
+        "action_gap": 0.8032870665192604,
+        "effective_rank": 8.40379524230957,
+        "shuffled_over_true": 1.774221590225088,
+        "gap_over_true": 1.9982372378625957,
+        "passes": true
+      },
+      "match": true
+    },
+    {
+      "step": 8000,
+      "recorded": {
+        "prediction_mse": 0.3478618524968624,
+        "persistence_mse": 0.8273738231509924,
+        "shuffled_action_mse": 0.6929555144160986,
+        "action_gap": 0.7312376871705055,
+        "effective_rank": 9.804548263549805,
+        "shuffled_over_true": 1.9920422703502645,
+        "gap_over_true": 2.1020922010328826,
+        "passes": true
+      },
+      "recomputed": {
+        "prediction_mse": 0.3478606138378382,
+        "persistence_mse": 0.8273868625983596,
+        "shuffled_action_mse": 0.6929834391921759,
+        "action_gap": 0.7312225475907326,
+        "effective_rank": 9.804468154907227,
+        "shuffled_over_true": 1.9921296393595833,
+        "gap_over_true": 2.102056164172716,
+        "passes": true
+      },
+      "match": true
+    },
+    {
+      "step": 12000,
+      "recorded": {
+        "prediction_mse": 0.3721479792147875,
+        "persistence_mse": 1.0903415344655514,
+        "shuffled_action_mse": 0.7365208230912685,
+        "action_gap": 0.7471570298075676,
+        "effective_rank": 10.458892822265625,
+        "shuffled_over_true": 1.9791074094914836,
+        "gap_over_true": 2.0076879938567163,
+        "passes": true
+      },
+      "recomputed": {
+        "prediction_mse": 0.37217562552541494,
+        "persistence_mse": 1.090359153226018,
+        "shuffled_action_mse": 0.7365666534751654,
+        "action_gap": 0.7471466585993767,
+        "effective_rank": 10.458159446716309,
+        "shuffled_over_true": 1.9790835373362383,
+        "gap_over_true": 2.0075109903949255,
+        "passes": true
+      },
+      "match": true
+    },
+    {
+      "step": 16000,
+      "recorded": {
+        "prediction_mse": 0.39977795258164406,
+        "persistence_mse": 0.9695905763655901,
+        "shuffled_action_mse": 0.7835687678307295,
+        "action_gap": 0.7004769667983055,
+        "effective_rank": 11.431306838989258,
+        "shuffled_over_true": 1.9600099574543355,
+        "gap_over_true": 1.7521650763250924,
+        "passes": true
+      },
+      "recomputed": {
+        "prediction_mse": 0.3997731590643525,
+        "persistence_mse": 0.9695669328793883,
+        "shuffled_action_mse": 0.7835811264812946,
+        "action_gap": 0.700441624969244,
+        "effective_rank": 11.431028366088867,
+        "shuffled_over_true": 1.960064373294155,
+        "gap_over_true": 1.7520976811164357,
+        "passes": true
+      },
+      "match": true
+    },
+    {
+      "step": 20000,
+      "recorded": {
+        "prediction_mse": 0.4270393131300807,
+        "persistence_mse": 1.0238817371428013,
+        "shuffled_action_mse": 0.8197250179946423,
+        "action_gap": 0.7067434415221214,
+        "effective_rank": 12.027111053466797,
+        "shuffled_over_true": 1.9195539913791153,
+        "gap_over_true": 1.6549844939143574,
+        "passes": true
+      },
+      "recomputed": {
+        "prediction_mse": 0.4270136337727308,
+        "persistence_mse": 1.0238708071410656,
+        "shuffled_action_mse": 0.8196987695991993,
+        "action_gap": 0.7067495509982109,
+        "effective_rank": 12.026854515075684,
+        "shuffled_over_true": 1.919607958080952,
+        "gap_over_true": 1.6550983273156186,
+        "passes": true
+      },
+      "match": true
+    },
+    {
+      "step": 24000,
+      "recorded": {
+        "prediction_mse": 0.47684358339756727,
+        "persistence_mse": 0.9590098969638348,
+        "shuffled_action_mse": 0.8907094933092594,
+        "action_gap": 0.7175619415938854,
+        "effective_rank": 12.3994140625,
+        "shuffled_over_true": 1.867928025712013,
+        "gap_over_true": 1.5048161841272376,
+        "passes": true
+      },
+      "recomputed": {
+        "prediction_mse": 0.476831222884357,
+        "persistence_mse": 0.959032341837883,
+        "shuffled_action_mse": 0.8907146826386452,
+        "action_gap": 0.7175456583499908,
+        "effective_rank": 12.399618148803711,
+        "shuffled_over_true": 1.867987329459474,
+        "gap_over_true": 1.5048210434072453,
+        "passes": true
+      },
+      "match": true
+    }
+  ],
+  "gates_match": true,
+  "selected_recorded": 8000,
+  "selected_recomputed": 8000,
+  "labels_in_loss": [],
+  "validation_episodes": 16,
+  "training_transitions": 212814,
+  "training_seconds": 1598.5380175113678,
+  "finished": "2026-12-11 21:32:03",
+  "verified": true
+}

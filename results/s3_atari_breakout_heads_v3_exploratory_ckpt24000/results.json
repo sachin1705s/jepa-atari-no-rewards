@@ -1,0 +1,125 @@
+{
+  "replay_exact": {
+    "train": true,
+    "validation": true
+  },
+  "train_frames": 21955,
+  "real_validation": {
+    "paddle_r2": 0.9962130594067276,
+    "ball_x_r2": 0.9488439671695232,
+    "ball_y_r2": 0.9792587701231241,
+    "paddle_y_r2": 0.9962130594067276,
+    "ball_drawn_accuracy": 0.990160062975597,
+    "frames": 7622,
+    "ball_frames": 6811
+  },
+  "imagined_by_step": [
+    {
+      "step": 1,
+      "paddle_r2": 0.9860582230612636,
+      "ball_x_r2": 0.8854076713323593,
+      "ball_y_r2": 0.9335353448987007,
+      "paddle_y_r2": 0.9860582230612636,
+      "ball_drawn_accuracy": 0.94921875,
+      "frames": 1024,
+      "ball_frames": 947,
+      "ball_forecast_error_px": 7.043065428733826,
+      "ball_stays_put_error_px": 5.01133918762207,
+      "forecast_windows": 926
+    },
+    {
+      "step": 2,
+      "paddle_r2": 0.9838310070335865,
+      "ball_x_r2": 0.8561778366565704,
+      "ball_y_r2": 0.8952571749687195,
+      "paddle_y_r2": 0.9838310070335865,
+      "ball_drawn_accuracy": 0.935546875,
+      "frames": 1024,
+      "ball_frames": 936,
+      "ball_forecast_error_px": 8.30820381641388,
+      "ball_stays_put_error_px": 9.704746007919312,
+      "forecast_windows": 906
+    },
+    {
+      "step": 3,
+      "paddle_r2": 0.9822678919881582,
+      "ball_x_r2": 0.8255018591880798,
+      "ball_y_r2": 0.8631394952535629,
+      "paddle_y_r2": 0.9822678919881582,
+      "ball_drawn_accuracy": 0.9365234375,
+      "frames": 1024,
+      "ball_frames": 935,
+      "ball_forecast_error_px": 9.128247499465942,
+      "ball_stays_put_error_px": 14.224580526351929,
+      "forecast_windows": 895
+    },
+    {
+      "step": 4,
+      "paddle_r2": 0.9781380146741867,
+      "ball_x_r2": 0.8025109469890594,
+      "ball_y_r2": 0.8553154319524765,
+      "paddle_y_r2": 0.9781380146741867,
+      "ball_drawn_accuracy": 0.9365234375,
+      "frames": 1024,
+      "ball_frames": 935,
+      "ball_forecast_error_px": 9.949924945831299,
+      "ball_stays_put_error_px": 18.42105269432068,
+      "forecast_windows": 893
+    },
+    {
+      "step": 5,
+      "paddle_r2": 0.9753209073096514,
+      "ball_x_r2": 0.8118416965007782,
+      "ball_y_r2": 0.8279163390398026,
+      "paddle_y_r2": 0.9753209073096514,
+      "ball_drawn_accuracy": 0.93359375,
+      "frames": 1024,
+      "ball_frames": 929,
+      "ball_forecast_error_px": 9.670591950416565,
+      "ball_stays_put_error_px": 22.50340461730957,
+      "forecast_windows": 881
+    },
+    {
+      "step": 6,
+      "paddle_r2": 0.9718913547694683,
+      "ball_x_r2": 0.8045284003019333,
+      "ball_y_r2": 0.7868898510932922,
+      "paddle_y_r2": 0.9718913547694683,
+      "ball_drawn_accuracy": 0.9267578125,
+      "frames": 1024,
+      "ball_frames": 921,
+      "ball_forecast_error_px": 10.050826072692871,
+      "ball_stays_put_error_px": 26.415321826934814,
+      "forecast_windows": 868
+    },
+    {
+      "step": 7,
+      "paddle_r2": 0.9686980806291103,
+      "ball_x_r2": 0.7901290357112885,
+      "ball_y_r2": 0.7412731945514679,
+      "paddle_y_r2": 0.9686980806291103,
+      "ball_drawn_accuracy": 0.9306640625,
+      "frames": 1024,
+      "ball_frames": 918,
+      "ball_forecast_error_px": 10.428727865219116,
+      "ball_stays_put_error_px": 30.227324962615967,
+      "forecast_windows": 860
+    },
+    {
+      "step": 8,
+      "paddle_r2": 0.9629117101430893,
+      "ball_x_r2": 0.7719403952360153,
+      "ball_y_r2": 0.7010421752929688,
+      "paddle_y_r2": 0.9629117101430893,
+      "ball_drawn_accuracy": 0.916015625,
+      "frames": 1024,
+      "ball_frames": 921,
+      "ball_forecast_error_px": 11.144969463348389,
+      "ball_stays_put_error_px": 33.47958326339722,
+      "forecast_windows": 857
+    }
+  ],
+  "object_gate_passes": true,
+  "forecast_check_passes": false,
+  "seconds": 252.5
+}

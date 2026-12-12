@@ -1,0 +1,15 @@
+{
+  "run": "benchmark/runs/s3_atari_enduro_play_ckpt24000_shuffled_v1",
+  "games": 5,
+  "mismatches": [],
+  "source_changes": [],
+  "summary_from_replay": {
+    "shuffled": {
+      "mean": 22.2,
+      "std": 11.617228585166083,
+      "games": 5
+    }
+  },
+  "summary_matches": true,
+  "verified": true
+}

@@ -1,0 +1,26 @@
+# Python 3.11. Versions in comments are the ones the results were produced with.
+
+# Model and training
+torch>=2.2            # 2.14.0
+timm>=1.0             # 1.0.29 (ViT encoder in aqmario/model.py)
+numpy>=1.26,<2        # 1.26.4
+
+# Atari through the Arcade Learning Environment. The repo holds no ROM files;
+# the code asks ale-py for them (ale_py.roms.get_rom_path).
+ale-py>=0.11          # 0.12.1
+
+# Screens, clips and charts
+opencv-python-headless>=4.8   # 5.0.0.93
+pillow>=10                    # 12.3.0 (render_planner_demo.py)
+matplotlib>=3.8               # render_*.py charts only
+
+# Tests
+pytest>=8             # 9.1.1
+
+# Optional: train on a rented GPU with benchmark/modal_train.py (costs money)
+# modal
+
+# Also needed, not on this list: MinAtar. blog_experiments/breakout_pilot.py imports it
+# at the top, and the Atari trainer imports that file. Clone it where the code looks for it:
+#   git clone https://github.com/kenjyoung/MinAtar tmp/deadline-minatar
+# See "Install" in the README.

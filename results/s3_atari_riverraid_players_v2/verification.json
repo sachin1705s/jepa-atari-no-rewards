@@ -1,0 +1,100 @@
+{
+  "run": "benchmark/runs/s3_atari_riverraid_players_v2",
+  "games": 180,
+  "mismatches": [],
+  "source_changes": [],
+  "summary_from_replay": {
+    "v1_noise00_cap1000": {
+      "mean": 3374.0,
+      "std": 705.6089568592507,
+      "games": 10
+    },
+    "v1_noise00_cap3000": {
+      "mean": 3446.0,
+      "std": 804.7633192436147,
+      "games": 10
+    },
+    "v1_noise05_cap1000": {
+      "mean": 3244.0,
+      "std": 812.8985176514963,
+      "games": 10
+    },
+    "v1_noise05_cap3000": {
+      "mean": 3441.0,
+      "std": 1089.5636741374963,
+      "games": 10
+    },
+    "v1_noise20_cap1000": {
+      "mean": 2828.0,
+      "std": 306.6855066676611,
+      "games": 10
+    },
+    "v1_noise20_cap3000": {
+      "mean": 2828.0,
+      "std": 306.6855066676611,
+      "games": 10
+    },
+    "v2_noise00_cap1000": {
+      "mean": 2616.0,
+      "std": 219.00684920796428,
+      "games": 10
+    },
+    "v2_noise00_cap3000": {
+      "mean": 2616.0,
+      "std": 219.00684920796428,
+      "games": 10
+    },
+    "v2_noise05_cap1000": {
+      "mean": 3016.0,
+      "std": 439.1628399580274,
+      "games": 10
+    },
+    "v2_noise05_cap3000": {
+      "mean": 3025.0,
+      "std": 444.5503346079047,
+      "games": 10
+    },
+    "v2_noise20_cap1000": {
+      "mean": 2594.0,
+      "std": 413.2360100475272,
+      "games": 10
+    },
+    "v2_noise20_cap3000": {
+      "mean": 2594.0,
+      "std": 413.2360100475272,
+      "games": 10
+    },
+    "v2r_noise00_cap1000": {
+      "mean": 3017.0,
+      "std": 289.5531039377751,
+      "games": 10
+    },
+    "v2r_noise00_cap3000": {
+      "mean": 3522.0,
+      "std": 726.5369914877012,
+      "games": 10
+    },
+    "v2r_noise05_cap1000": {
+      "mean": 2860.0,
+      "std": 476.04621624375926,
+      "games": 10
+    },
+    "v2r_noise05_cap3000": {
+      "mean": 2860.0,
+      "std": 476.04621624375926,
+      "games": 10
+    },
+    "v2r_noise20_cap1000": {
+      "mean": 2810.0,
+      "std": 531.0743827374844,
+      "games": 10
+    },
+    "v2r_noise20_cap3000": {
+      "mean": 2810.0,
+      "std": 531.0743827374844,
+      "games": 10
+    }
+  },
+  "summary_matches": true,
+  "verified": true
+}

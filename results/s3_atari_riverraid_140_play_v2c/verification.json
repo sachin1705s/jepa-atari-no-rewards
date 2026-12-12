@@ -1,0 +1,20 @@
+{
+  "run": "benchmark/runs/s3_atari_riverraid_140_play_v2c",
+  "games": 20,
+  "mismatches": [],
+  "source_changes": [],
+  "summary_from_replay": {
+    "jepa": {
+      "mean": 2006.0,
+      "std": 312.8322234041755,
+      "games": 10
+    },
+    "shuffled": {
+      "mean": 1972.0,
+      "std": 309.7030836139673,
+      "games": 10
+    }
+  },
+  "summary_matches": true,
+  "verified": true
+}

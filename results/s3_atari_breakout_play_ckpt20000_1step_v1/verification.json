@@ -1,0 +1,19 @@
+{
+  "run": "benchmark/runs/s3_atari_breakout_play_ckpt20000_1step_v1",
+  "games": 20,
+  "mismatches": [],
+  "source_changes": [],
+  "summary": {
+    "jepa": {
+      "mean": 5.9,
+      "std": 1.3,
+      "games": 10
+    },
+    "shuffled": {
+      "mean": 5.1,
+      "std": 3.3600595232822887,
+      "games": 10
+    }
+  },
+  "verified": true
+}

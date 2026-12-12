@@ -1,0 +1,42 @@
+{
+  "protocol": "benchmark/PROTOCOL_v3_amendment19_riverraid_fixes.md",
+  "game": "atari_riverraid",
+  "frames_per_decision": 4,
+  "args": {
+    "heads": "benchmark/runs/s3_atari_riverraid_140_heads_v2_ckpt36000",
+    "out": "benchmark/runs/s3_atari_riverraid_140_play_v2c",
+    "players": [
+      "jepa",
+      "shuffled"
+    ],
+    "seeds": null,
+    "cap": 1000,
+    "bank": 64,
+    "min_hold": 1,
+    "slow": true,
+    "clip_seed": 47000
+  },
+  "seeds": [
+    47000,
+    47001,
+    47002,
+    47003,
+    47004,
+    47005,
+    47006,
+    47007,
+    47008,
+    47009
+  ],
+  "checkpoint_sha256": "ced2a238d2da56e3d6f10f34a5fae01a5a96bb60c3dbb0e6c1b96f74c12ffc97",
+  "head_sha256": "f349b6b44fe84f43594328090f75b418cf39d1c8a38ea45087fb6a037ab10c29",
+  "goal": "per imagined step, px: if no jet is read CRASH=3200; else min(aim + 4*bank, 3200) with aim = min(|jet x - object x|, 40)^2 when an object is read (0 when not) and bank = sum over the bands where water is read (own rows, 1-16 ahead, 17-32 ahead) of max(0, 12 - (jet x - left edge))^2 + max(0, 12 - (right edge - jet x))^2; summed over the 8 steps; fire held in every plan; fire when no jet is read on the current real frame; ties to the first plan (hold fire); no score or reward",
+  "sources": {
+    "benchmark/riverraid_play_v2.py": "8a80d542a90997b0cd1a561aa951dd76639aaa917ae87461f253365d4d935a6f",
+    "benchmark/riverraid_heads_v2.py": "84e1af97580bada7ae2798c3d5b28dd05cd57d7d696af9b869e907db94c2108f",
+    "benchmark/atari_heads.py": "e7f5bed3e20abd34beedf1ad925384a5c5c4bf26647c36a26197e0fab2987a5e",
+    "benchmark/games.py": "6fed4186a312306714d38a1cc443327cd882f46b639713b3bc92cc481ea3c979",
+    "benchmark/train_jepa_v2.py": "7a3aee2b69db1adaa14ae2e6906527ad6dff5b2004212ac71707948839746ec4",
+    "aqmario/model.py": "4f3aa605494d2d0426c9306b0f77e9f2449865db3539296cb306b4e1fd7b7263"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "protocol": "benchmark/PROTOCOL_v3_amendment19_riverraid_fixes.md",
+  "game": "atari_riverraid",
+  "frames_per_decision": 4,
+  "args": {
+    "out": "benchmark/runs/s3_atari_riverraid_players_v2",
+    "versions": [
+      "v1",
+      "v2",
+      "v2r"
+    ],
+    "noise": [
+      0.0,
+      0.05,
+      0.2
+    ],
+    "caps": [
+      1000,
+      3000
+    ],
+    "seeds": null
+  },
+  "seeds": [
+    47000,
+    47001,
+    47002,
+    47003,
+    47004,
+    47005,
+    47006,
+    47007,
+    47008,
+    47009
+  ],
+  "sources": {
+    "benchmark/riverraid_player_v2.py": "4eb8479e34d9fd0905a7429a351bd456f643bfff6a0574bd82682083c0f12c13",
+    "benchmark/atari_players.py": "8d9cdc0ad172693245f2b69dfb5124222cc578b8cc333ea02632ac3a1e5a5c73",
+    "benchmark/games.py": "6fed4186a312306714d38a1cc443327cd882f46b639713b3bc92cc481ea3c979"
+  }
+}

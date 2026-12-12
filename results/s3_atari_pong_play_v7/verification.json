@@ -1,0 +1,32 @@
+{
+  "run": "benchmark/runs/s3_atari_pong_play_v7",
+  "games": 40,
+  "mismatches": [],
+  "source_changes": [
+    "benchmark/atari_heads.py",
+    "benchmark/train_jepa_v2.py"
+  ],
+  "summary": {
+    "jepa": {
+      "mean": -13.9,
+      "std": 2.7367864366808017,
+      "games": 10
+    },
+    "shuffled": {
+      "mean": -18.7,
+      "std": 1.2688577540449522,
+      "games": 10
+    },
+    "scripted": {
+      "mean": -14.7,
+      "std": 1.7349351572897471,
+      "games": 10
+    },
+    "random": {
+      "mean": -20.5,
+      "std": 0.6708203932499369,
+      "games": 10
+    }
+  },
+  "verified": true
+}

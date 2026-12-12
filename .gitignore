@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# run outputs and weights
+runs/
+*.pt
+*.npz
+
+# third-party clone (see README, Install)
+tmp/
+
+.DS_Store

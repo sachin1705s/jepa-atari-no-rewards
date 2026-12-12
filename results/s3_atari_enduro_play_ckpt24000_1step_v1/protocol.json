@@ -1,0 +1,45 @@
+{
+  "protocol": "benchmark/PROTOCOL_v3_amendment20_enduro_1step.md",
+  "game": "atari_enduro",
+  "frames_per_decision": 8,
+  "args": {
+    "heads": "benchmark/runs/s3_atari_enduro_heads_ckpt24000_v1",
+    "out": "benchmark/runs/s3_atari_enduro_play_ckpt24000_1step_v1",
+    "players": [
+      "jepa",
+      "shuffled"
+    ],
+    "seeds": [
+      46000,
+      46001,
+      46002,
+      46003,
+      46004
+    ],
+    "cap": 2000,
+    "bank": 64,
+    "min_hold": 1,
+    "brake": false,
+    "clip_seed": 46000
+  },
+  "seeds": [
+    46000,
+    46001,
+    46002,
+    46003,
+    46004
+  ],
+  "checkpoint_sha256": "35b790e970aa61881dd43fe118dce86699f1585b8f76563b66238ab458377be6",
+  "head_sha256": "576278e77baeeb98889b3587ae1e0a1fc1125e5b48d7bbfbcfe594725575e8dc",
+  "goal": "amendment 7, unchanged: sum over 8 imagined steps of [car drawn] x max(0, 16 px - |player x - car x|)^2; fire when no car is read on the current real frame; no score or reward",
+  "sources": {
+    "benchmark/enduro_play_v2.py": "26f58006c90b1106fa419662dbdd68d0dd4907e9897dfdf46c3810f142d70d5a",
+    "benchmark/enduro_play.py": "5bde05f1bbf30810e4951394cf312149e0bd00276978a91326f4edc9d5fd8a23",
+    "benchmark/atari_play.py": "87a1e47ff9a6ef2ca4a69135d0ce36638e12317d394777e2a739c390829e1bf3",
+    "benchmark/atari_heads.py": "e7f5bed3e20abd34beedf1ad925384a5c5c4bf26647c36a26197e0fab2987a5e",
+    "benchmark/games.py": "6fed4186a312306714d38a1cc443327cd882f46b639713b3bc92cc481ea3c979",
+    "benchmark/atari_players.py": "8d9cdc0ad172693245f2b69dfb5124222cc578b8cc333ea02632ac3a1e5a5c73",
+    "benchmark/train_jepa_v2.py": "7a3aee2b69db1adaa14ae2e6906527ad6dff5b2004212ac71707948839746ec4",
+    "aqmario/model.py": "4f3aa605494d2d0426c9306b0f77e9f2449865db3539296cb306b4e1fd7b7263"
+  }
+}

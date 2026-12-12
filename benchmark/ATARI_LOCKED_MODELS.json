@@ -1,0 +1,110 @@
+{
+ "note": "Locked (saved) Atari models. A lock is a pointer plus file hashes; the files are read-only. Change an entry only on the project lead's say-so and keep the old entry under 'history'.",
+ "atari_breakout": {
+  "status": "interim lock, 2026-12-11 (PROTOCOL_v3 amendment 15); stays until the amendment-16 retrain is tested",
+  "checkpoint": "benchmark/runs/s1_atari_breakout_140_moving_h8_v1/checkpoint_24000.pt",
+  "checkpoint_sha256": "2422a4bee3da2cb46f5ab2aed25bbb92b772f5720b205bf13b496ceeb34712df",
+  "head": "benchmark/runs/s3_atari_breakout_heads_v3_exploratory_ckpt24000/head.pt",
+  "head_sha256": "bca214154c88dca2e3d572d7611d7c5741788fb265acdc2eab8b0651146a8bda",
+  "remote_copy": "Modal volume aqmario-runs: s1/s1_atari_breakout_140_moving_h8_v1/checkpoint_24000.pt (the head exists only locally)",
+  "frame_size": 140,
+  "frames_per_decision": 4,
+  "planner": {
+   "min_hold": 1,
+   "bank": 64,
+   "goal": "v2",
+   "serve": "FIRE when no ball is read",
+   "horizon": 8
+  },
+  "play_command": ".venv/bin/python benchmark/atari_play.py --heads benchmark/runs/s3_atari_breakout_heads_v3_exploratory_ckpt24000 --out <new run dir> --game atari_breakout --min-hold 1 --goal v2 --bank 64 --cap 3000",
+  "selected_by": "lowest step-1 ball forecast error on validation recordings among gate-passing checkpoints (7.0 px; adopted after play results were seen, see amendment 15 part A)",
+  "verified_results": {
+   "seeds_45000_45009": {
+    "run": "benchmark/runs/s3_atari_breakout_play_v5",
+    "planner": "12.3 +/- 6.0",
+    "shuffled": "4.2 +/- 2.1",
+    "screen_reader": "21.2 +/- 7.2 (play_v4)",
+    "random": "1.2 +/- 0.9 (play_v4)"
+   },
+   "seeds_45100_45109": {
+    "run": "benchmark/runs/s3_atari_breakout_play_v6",
+    "planner": "14.9 +/- 8.1",
+    "shuffled": "5.5 +/- 2.1",
+    "screen_reader": "27.2 +/- 13.1",
+    "random": "1.3 +/- 1.4",
+    "reading_amendment15_partB": "above shuffled, bar not cleared (gap 9.4 exceeds the larger std 8.1 but not the sum of the two stds 10.2)"
+   },
+   "other_checkpoint_checked": "checkpoint 20000 with the 1-step planner on seeds 45000-45009: 5.9 +/- 1.3 vs shuffled 5.1 +/- 3.4 (benchmark/runs/s3_atari_breakout_play_ckpt20000_1step_v1, verified); lock not moved"
+  },
+  "history": []
+ },
+ "atari_enduro": {
+  "status": "locked 2026-12-12 on the project lead's instruction (PROTOCOL_v3 amendment 14, closing note): keep checkpoints 4000 and 24000; checkpoints 8000-20000 were not played. A keep decision, not a rule outcome: the registered stage-1 rule picks 8000.",
+  "checkpoints": {
+   "4000": {
+    "checkpoint": "benchmark/runs/s1_atari_enduro_140_moving_h8_v1/checkpoint_4000.pt",
+    "checkpoint_sha256": "eec884556729c92aa06446d5babbb2b0bcf7ff5698a700730a853ce04c70da36",
+    "head": "benchmark/runs/s3_atari_enduro_heads_ckpt4000_v1/head.pt",
+    "head_sha256": "2e9294cc43adae2e66e8ff8d38a59faf8714e8a7c56a44efcd779858b1d7415c",
+    "verified_play_seeds_46000_46004": {
+     "planner_holds_2_4": "33.8 +/- 10.9",
+     "note": "forecast check fails at all three steps (12.5/3.9, 13.3/10.1, 14.2/13.4 px vs stays put); no shuffled row was played"
+    }
+   },
+   "24000": {
+    "checkpoint": "benchmark/runs/s1_atari_enduro_140_moving_h8_v1/checkpoint_24000.pt",
+    "checkpoint_sha256": "35b790e970aa61881dd43fe118dce86699f1585b8f76563b66238ab458377be6",
+    "head": "benchmark/runs/s3_atari_enduro_heads_ckpt24000_v1/head.pt",
+    "head_sha256": "576278e77baeeb98889b3587ae1e0a1fc1125e5b48d7bbfbcfe594725575e8dc",
+    "verified_play_seeds_46000_46004": {
+     "planner_holds_2_4": "30.2 +/- 9.8",
+     "shuffled": "22.2 +/- 11.6",
+     "note": "forecast beats stays put at steps 4 and 8 only (8.4/3.9, 9.2/10.1, 10.4/13.4 px)"
+    }
+   }
+  },
+  "remote_copy": "Modal volume aqmario-runs: s1/s1_atari_enduro_140_moving_h8_v1/ (heads exist only locally)",
+  "frame_size": 140,
+  "planner": {
+   "holds": "2-4 decisions (default)",
+   "bank": 64,
+   "horizon": 8
+  },
+  "yardsticks_same_seeds": {
+   "clean_screen_reader": "67.6 +/- 11.7",
+   "old_84px_planner": "29.2 +/- 13.8",
+   "old_84px_shuffled": "22.2 +/- 8.8",
+   "screen_reader_20pct_random": "20.6 +/- 16.6",
+   "hold_fire": "16.0",
+   "random": "0"
+  },
+  "reading": "neither checkpoint is separated from its shuffled ablation or from the old 84 px model on five games; both are far below the clean screen reader",
+  "history": []
+ },
+ "atari_riverraid": {
+  "status": "locked 2026-12-12 on the project lead's instruction ('finalize this one as well, the best one'); best setting of the amendment-18/19 tests. Not counted as working: the planner does not beat its shuffled ablation.",
+  "checkpoint": "benchmark/runs/s1_atari_riverraid_140_moving_h8_v1/checkpoint_36000.pt",
+  "checkpoint_sha256": "ced2a238d2da56e3d6f10f34a5fae01a5a96bb60c3dbb0e6c1b96f74c12ffc97",
+  "head": "benchmark/runs/s3_atari_riverraid_140_heads_v2_ckpt36000/head.pt",
+  "head_sha256": "f349b6b44fe84f43594328090f75b418cf39d1c8a38ea45087fb6a037ab10c29",
+  "remote_copy": "Modal volume aqmario-runs: s1/s1_atari_riverraid_140_moving_h8_v1/checkpoint_36000.pt (the head exists only locally)",
+  "frame_size": 140,
+  "frames_per_decision": 4,
+  "selection": "lowest lane-centre forecast error among gate-passing checkpoints (amendment 18); no play score used",
+  "planner": {
+   "script": "benchmark/riverraid_play_v2.py",
+   "min_hold": 1,
+   "slow": true,
+   "bank": 64,
+   "goal": "v2 aiming goal with brake"
+  },
+  "results": {
+   "run": "benchmark/runs/s3_atari_riverraid_140_play_v2c",
+   "seeds": "47000-47009",
+   "planner": "2006 +- 313",
+   "shuffled": "1972 +- 310",
+   "verified": true,
+   "yardsticks": "random 1416 +- 382; clean screen reader 3374 +- 706"
+  }
+ }
+}

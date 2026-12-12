@@ -1,0 +1,94 @@
+{
+  "protocol": "benchmark/PROTOCOL_v3.md stage 1",
+  "game": "atari_riverraid",
+  "args": {
+    "game": "atari_riverraid",
+    "out": "/vol/s1/s1_atari_riverraid_140_moving_h8_v1",
+    "updates": 36000,
+    "warm": 2000,
+    "batch": 8,
+    "episodes": 128,
+    "seed": 48,
+    "sigreg": 3.0,
+    "inverse": 1.0,
+    "contrast": 1.0,
+    "cov": 0.0,
+    "motion": 0.0,
+    "diff": true,
+    "context": 3,
+    "horizon": 8,
+    "no_stopgrad": false,
+    "action_add": false,
+    "scripted_noise": 0.2,
+    "arrival_weight": 0.0,
+    "collection": "half-random",
+    "ema": 0.0,
+    "moving": 1.0,
+    "moving_cell": 5,
+    "frame_size": 140,
+    "skip": 4,
+    "levels": [
+      "1-1"
+    ],
+    "val_levels": [
+      "1-1"
+    ],
+    "cap": 1000,
+    "ckpt_every": 4000,
+    "lr": 0.0003,
+    "threads": 8,
+    "note": "",
+    "scripted_clean": false
+  },
+  "device": "cuda",
+  "objective": "prediction MSE + 3.0 SIGReg(64 proj) + 1.0 inverse-action CE + 1.0 action-contrast hinge + 0.0 covariance penalty + 0.0 changed-cell BCE (frames only) ; predictor horizon 8 (window 11) ; + 1 x class-weighted BCE to the changed-block map (5px blocks, frame differences only) from real and from predicted latents",
+  "labels": "frames and recorded input actions only; reward/termination/position archived for reporting, never in a loss",
+  "gates": {
+    "shuffled_over_true": 1.5,
+    "gap_over_true": 0.25,
+    "effective_rank": 8.0,
+    "true_below_persistence": true
+  },
+  "selection": "checkpoint with the largest shuffled-over-true ratio among those passing every gate on validation; none if none pass",
+  "collection": {
+    "train_seeds": [
+      71000,
+      71127
+    ],
+    "validation_seeds": [
+      73000,
+      73015
+    ],
+    "cap": 1000,
+    "policy": "even episodes uniform random; odd episodes the screen-reading player (benchmark/atari_players.py) with 20% random actions",
+    "levels": [
+      "1-1"
+    ],
+    "val_levels": [
+      "1-1"
+    ],
+    "frame_size": 140,
+    "skip": 4
+  },
+  "sources": {
+    "benchmark/train_jepa_v2.py": "7a3aee2b69db1adaa14ae2e6906527ad6dff5b2004212ac71707948839746ec4",
+    "benchmark/games.py": "6fed4186a312306714d38a1cc443327cd882f46b639713b3bc92cc481ea3c979",
+    "benchmark/players.py": "bcad1061ce9870546d3876981712fdd563f3e64e3a48e2a2cfcdb45d7661754c",
+    "benchmark/train_jepa_game.py": "22e7a0e1a48e4997d09e889ade1059cc79eab3fe5aea1c8c0ee9e6bc42289a1d",
+    "benchmark/diag_freeway_latent.py": "036c8f176cc88f449ebe7aca4e453e7c042d96bbe94d7afd6bbad33d6dc6b93e",
+    "aqmario/model.py": "4f3aa605494d2d0426c9306b0f77e9f2449865db3539296cb306b4e1fd7b7263",
+    "aqmario/losses.py": "43063b325dcb897695ac1ed7e2c6159317d910847d086eb050b6d23ecc25a5e5",
+    "aqmario/config.py": "3f680e6d3af47e7dbbea81232841ec61233c92b81c67b674dc1857738773c7ef",
+    "blog_experiments/breakout_pilot.py": "14f214a8baf9959ba5ff53267a956e1bf2487acd160a7c1830767c8f1b123fe2",
+    "blog_experiments/selfsupervised_breakout.py": "23fa4048ed3f9929f7e69270eea18a3e33c8b945cfdd4afa2d242700c004e6bf",
+    "benchmark/atari_players.py": "8d9cdc0ad172693245f2b69dfb5124222cc578b8cc333ea02632ac3a1e5a5c73"
+  },
+  "params": {
+    "encoder": 5733120,
+    "action_encoder": 38592,
+    "predictor": 4037952,
+    "total": 9809664
+  },
+  "started": "2026-12-12 04:23:00",
+  "note": ""
+}

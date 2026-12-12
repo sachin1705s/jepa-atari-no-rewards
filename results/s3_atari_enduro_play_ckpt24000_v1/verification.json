@@ -1,0 +1,15 @@
+{
+  "run": "benchmark/runs/s3_atari_enduro_play_ckpt24000_v1",
+  "games": 5,
+  "mismatches": [],
+  "source_changes": [],
+  "summary_from_replay": {
+    "jepa": {
+      "mean": 30.2,
+      "std": 9.80612053770501,
+      "games": 5
+    }
+  },
+  "summary_matches": true,
+  "verified": true
+}

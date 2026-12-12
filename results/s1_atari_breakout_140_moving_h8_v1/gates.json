@@ -1,0 +1,86 @@
+[
+  {
+    "step": 0,
+    "prediction_mse": 0.37384589575231075,
+    "persistence_mse": 1.3155474363202302e-06,
+    "shuffled_action_mse": 0.37384589575231075,
+    "action_gap": 0.0,
+    "effective_rank": 2.370466947555542,
+    "windows": 128,
+    "shuffled_over_true": 1.0,
+    "gap_over_true": 0.0,
+    "passes": false
+  },
+  {
+    "step": 4000,
+    "prediction_mse": 0.2543016988784075,
+    "persistence_mse": 1.0061859637498856,
+    "shuffled_action_mse": 0.8834645412862301,
+    "action_gap": 1.121051013469696,
+    "effective_rank": 9.343597412109375,
+    "windows": 128,
+    "shuffled_over_true": 3.474080374542257,
+    "gap_over_true": 4.408350468809563,
+    "passes": true
+  },
+  {
+    "step": 8000,
+    "prediction_mse": 0.2630750257521868,
+    "persistence_mse": 0.9397631138563156,
+    "shuffled_action_mse": 0.8074005618691444,
+    "action_gap": 1.011166773736477,
+    "effective_rank": 10.881206512451172,
+    "windows": 128,
+    "shuffled_over_true": 3.069088597675194,
+    "gap_over_true": 3.843644111961364,
+    "passes": true
+  },
+  {
+    "step": 12000,
+    "prediction_mse": 0.28256209567189217,
+    "persistence_mse": 0.9281878061592579,
+    "shuffled_action_mse": 0.7550263106822968,
+    "action_gap": 0.8505173772573471,
+    "effective_rank": 11.625160217285156,
+    "windows": 128,
+    "shuffled_over_true": 2.6720721648349626,
+    "gap_over_true": 3.010019356046106,
+    "passes": true
+  },
+  {
+    "step": 16000,
+    "prediction_mse": 0.2633984936401248,
+    "persistence_mse": 0.9620220586657524,
+    "shuffled_action_mse": 0.7126522436738014,
+    "action_gap": 0.7558170519769192,
+    "effective_rank": 11.786056518554688,
+    "windows": 128,
+    "shuffled_over_true": 2.705604856827623,
+    "gap_over_true": 2.8694813001078674,
+    "passes": true
+  },
+  {
+    "step": 20000,
+    "prediction_mse": 0.249213932082057,
+    "persistence_mse": 0.9334206320345402,
+    "shuffled_action_mse": 0.6366309188306332,
+    "action_gap": 0.6678660549223423,
+    "effective_rank": 12.429676055908203,
+    "windows": 128,
+    "shuffled_over_true": 2.554555893051011,
+    "gap_over_true": 2.679890523546005,
+    "passes": true
+  },
+  {
+    "step": 24000,
+    "prediction_mse": 0.23064702656120062,
+    "persistence_mse": 0.9004565961658955,
+    "shuffled_action_mse": 0.6131087876856327,
+    "action_gap": 0.6455226354300976,
+    "effective_rank": 11.964420318603516,
+    "windows": 128,
+    "shuffled_over_true": 2.6582124071863915,
+    "gap_over_true": 2.79874683430533,
+    "passes": true
+  }
+]
